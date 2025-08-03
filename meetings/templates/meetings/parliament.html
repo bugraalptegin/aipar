@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Parlament Majlis > Vizualizatsiya</title>
+  <style>
+    body { font-family: sans-serif; margin: 1rem; }
+    .meeting-card { border: 1px solid #ccc; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+    .agents { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .agent { background: #f0f0f0; padding: .3rem .6rem; border-radius: 4px; }
+    .vote-chart { margin-top: .5rem; }
+    .transcript { font-size: .9rem; color: #333; margin-top: .5rem; }
+  </style>
+</head>
+<body>
+  <h1>Parlament Majlislarining Vizualizatsiyasi</h1>
+  {% for meeting in meetings %}
+    <div class="meeting-card">
+      <h2>{{ meeting.title }}</h2>
+      <p><strong>Sana:</strong> {{ meeting.date|date:"d M Y H:i" }}</p>
+      <div class="agents">
+        {% for agent in meeting.agents.all %}
+          <span class="agent">{{ agent.name }}</span>
+        {% endfor %}
+      </div>
+      <div class="vote-chart">
+        <!-- Bu yerda JavaScript yoki Chart.js orqali ovoz natijalarini grafik ko‘rinishda chizasiz -->
+        <p><em>Ovozlarni grafiklashtirish uchun JS kodini qo‘shing.</em></p>
+      </div>
+      <div class="transcript">
+        {% for t in meeting.transcripts.all %}
+          <p><strong>[{{ t.timestamp|time:"H:i:s" }}] {{ t.speaker }}:</strong> {{ t.content }}</p>
+        {% endfor %}
+      </div>
+    </div>
+  {% empty %}
+    <p>Hozircha hech qanday majlis mavjud emas.</p>
+  {% endfor %}
+</body>
+</html>

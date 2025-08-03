@@ -1,0 +1,82 @@
+[
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "user",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Percival Oakroot",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "Quinn Amberfield",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Nolan Mindseer",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "assistant",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Quinn Amberfield",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "Rowena Sunbeam",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Olivia Hearthsong",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Rowena Sunbeam",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "Percival Oakroot",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Quinn Amberfield",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-min. \",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"20\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1753981260000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  },
+  {
+    "role": "User",
+    "content": "Assalomu alaykum, deputatlar!"
+  },
+  {
+    "role": "Rowena Sunbeam",
+    "content": "\u274c Xatolik: 429 - {\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-RateLimit-Reset\":\"1754006400000\"},\"provider_name\":null}},\"user_id\":\"user_30aNqd6flA68yxqyGpBz2dddrLy\"}"
+  }
+]

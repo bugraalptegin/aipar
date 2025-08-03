@@ -1,0 +1,72 @@
+/* <!-- session_detail.css (EU Parliament Style) -->
+#parliament-chamber {
+  position: relative;
+  width: 100%;
+  padding-top: 75%;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #e6f0fa, #d0e0f5);
+  overflow: visible;
+  margin: 0 auto;
+}
+.seat {
+  --angle: calc(180deg / var(--total));
+  --theta: calc(var(--i) * var(--angle));
+  position: absolute;
+  width: 45px; height: 45px;
+  border-radius: 50%;
+  background: #666;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(calc(-90deg + var(--theta))) translateY(-45%) rotate(calc(90deg - var(--theta)));
+  left: 50%; top: 50%;
+  transform-origin: center -140px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+.seat:hover {
+  transform: scale(1.2) rotate(calc(-90deg + var(--theta))) translateY(-45%) rotate(calc(90deg - var(--theta)));
+  z-index: 2;
+}
+.speaker {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #000;
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  top: 50%;
+  left: 50%;
+  margin: -25px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+.chat-log {
+  height: 250px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+  background: #fdfdfd;
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+.chat-bubble {
+  padding: 0.5rem 0.75rem;
+  margin: 0.25rem 0;
+  border-radius: 1rem;
+  max-width: 75%;
+}
+.chat-bubble.user {
+  background: #e0e0e0;
+  margin-left: auto;
+}
+.chat-bubble.agent {
+  background: #c8e6c9;
+  margin-right: auto;
+} */
